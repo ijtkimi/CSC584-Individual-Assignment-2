@@ -1,0 +1,249 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #EEEEEE;
+    margin: 0;
+    padding: 24px 16px;
+    color: #071B2B;
+}
+
+.container {
+    max-width: 1320px;
+    margin: 16px auto;
+    background-color: #ffffff;
+    padding: 32px;
+    border-radius: 12px;
+    border: 1px solid #B9E4E8;
+    box-shadow: 0 4px 12px rgba(7, 27, 43, 0.05);
+    overflow-x: auto;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #EEEEEE;
+    padding-bottom: 14px;
+    margin-bottom: 24px;
+}
+
+.navbar .brand {
+    font-size: 22px;
+    font-weight: 700;
+    color: #071B2B;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #167D8D;
+    font-weight: 600;
+    margin-left: 12px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    background-color: #B9E4E8;
+    color: #071B2B;
+}
+
+h2 {
+    color: #071B2B;
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-size: 22px;
+}
+
+/* Form Styling */
+label {
+    display: block;
+    font-weight: 600;
+    margin: 14px 0 6px;
+    font-size: 14px;
+    color: #071B2B;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1.5px solid #B9E4E8;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #ffffff;
+    color: #071B2B;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #167D8D;
+    box-shadow: 0 0 0 3px rgba(22, 125, 141, 0.15);
+}
+
+input[readonly] {
+    background-color: #EEEEEE;
+    color: #555555;
+    cursor: not-allowed;
+    border-color: #cccccc;
+}
+
+textarea {
+    resize: vertical;
+    height: 90px;
+}
+
+/* Button Styling */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #071B2B;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 16px;
+    white-space: nowrap;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: #167D8D;
+}
+
+.btn-icon {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    margin-top: 0;
+    border-radius: 6px;
+}
+
+.btn-edit {
+    background-color: #167D8D;
+    color: #ffffff;
+}
+
+.btn-edit:hover {
+    background-color: #0d5f6c;
+}
+
+.btn-danger {
+    background-color: #a82a2a;
+    color: #ffffff;
+}
+
+.btn-danger:hover {
+    background-color: #7f1d1d;
+}
+
+.btn-secondary {
+    background-color: #B9E4E8;
+    color: #071B2B;
+}
+
+.btn-secondary:hover {
+    background-color: #9acfd5;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #B9E4E8;
+    padding: 12px 14px;
+    text-align: left;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #071B2B;
+    color: #ffffff;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.col-id {
+    white-space: nowrap;
+    font-weight: 600;
+}
+
+.col-email {
+    overflow-wrap: anywhere;
+    min-width: 185px;
+}
+
+tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #f6fbfc;
+}
+
+/* Status Messages & Alerts */
+.alert-success {
+    background-color: #e6f7f4;
+    border-left: 4px solid #167D8D;
+    color: #0d5f6c;
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin-bottom: 18px;
+    font-weight: 500;
+}
+
+.alert-error {
+    background-color: #fdf2f2;
+    border-left: 4px solid #a82a2a;
+    color: #7f1d1d;
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin-bottom: 18px;
+    font-weight: 500;
+}
+
+/* Search Bar & Table Actions Layout */
+.search-box {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.search-box input {
+    max-width: 340px;
+}
+
+.search-box .btn {
+    margin-top: 0;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    white-space: nowrap;
+}
