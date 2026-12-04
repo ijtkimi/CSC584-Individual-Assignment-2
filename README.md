@@ -1,38 +1,50 @@
 # CSC584 Individual Assignment 2 – Student Profile Management System
 
-* **Name:** MUHAMMAD IZZAT HAKIMI BIN KHAIRUDIN
-* **Student ID:** 2025124107
-* **Course:** CSC584 – Enterprise Programming
-* **Group:** CDCS2404B
+## Student Information
 
-## Project Overview
-A web-based Student Profile Management System built using the **MVC (Model-View-Controller)** architecture in **NetBeans IDE 8.2** with **Java Servlets**, **JavaBeans**, **JSP**, **JDBC**, and **Apache Derby (Java DB)** running on **GlassFish Server 4.1.1**.
+- **Student Name:** MUHAMMAD IZZAT HAKIMI BIN KHAIRUDIN
+- **Student ID:** 2025124107
+- **Course:** CSC584 – Enterprise Programming
+- **Group:** CDCS2404B
 
-## System Features
-* **Create Profile (`index.jsp`):** Registers new student details (`studentID`, `studentname`, `programme`, `email`, `hobbies`, `introduction`) into `StudentProfileDB`.
-* **Profile Confirmation (`profile.jsp`):** Displays the newly created or updated profile record using `<jsp:useBean>` and `<jsp:getProperty>`.
-* **View & Search Profiles (`viewProfiles.jsp`):** Lists all student profiles from the database and supports real-time keyword search by Student ID or Student Name.
-* **Edit Profile (`editProfile.jsp`):** Allows updating existing student details while keeping the primary key (`studentID`) read-only.
-* **Delete Profile:** Removes individual records from the database with a JavaScript confirmation prompt.
+## Project Description
 
-## Database Setup
-1. Start Apache Derby (Java DB) in NetBeans **Services** and create a database named `StudentProfileDB` (User: `app`, Password: `app`).
-2. Execute the included `database.sql` script to create the `Profile` table and insert the initial sample records.
+The Student Profile Management System is a web-based application developed for CSC584 Individual Assignment 2. It allows student profile information to be registered and managed through a web interface.
 
-## Application Screenshots
+The application uses the Model-View-Controller (MVC) approach, with Java Servlets handling requests, a JavaBean representing profile data, JSP pages displaying the interface, and JDBC connecting the application to an Apache Derby (Java DB) database.
 
-### 1. Register Student Profile (`index.jsp`)
-<img width="1871" height="907" alt="index" src="https://github.com/user-attachments/assets/28c418a6-6c1b-4b3d-ad19-10931920672e" />
+## Implemented Features
 
-### 2. Submitted Profile Confirmation (`profile.jsp`)
-<img width="1902" height="907" alt="ouput" src="https://github.com/user-attachments/assets/e1e92d92-9639-4f4c-90fb-5475730494bf" />
+1. **Create Student Profile** – Register student details including Student ID, name, programme, email, hobbies and introduction.
+2. **Save Profile to Database** – Store submitted student information in the `Profile` table.
+3. **Profile Confirmation** – Display submitted or updated profile details.
+4. **View All Profiles** – Retrieve and display student records from the database.
+5. **Search Profiles** – Search student records using Student ID or student name.
+6. **Edit Profile** – Update existing student details while keeping Student ID read-only.
+7. **Delete Profile** – Delete a selected student record after a confirmation prompt.
 
-### 3. View All Profiles & Search (`viewProfiles.jsp`)
-<img width="1901" height="911" alt="liststudent" src="https://github.com/user-attachments/assets/af30b23e-9d62-4adb-a1c1-2c3d7d8099c2" />
+## Screenshots of the System
 
-<img width="1897" height="907" alt="search" src="https://github.com/user-attachments/assets/b510567c-7e5b-4bb9-9aa6-f81005d67511" />
+### 1. Register Student Profile
 
-### 4. Edit Student Profile (`editProfile.jsp`)
-<img width="1870" height="907" alt="edit" src="https://github.com/user-attachments/assets/a128da8d-9b32-4108-905a-d50a3690d8fd" />
+![Student profile registration page](Screenshots/index.png)
 
-<img width="1882" height="882" alt="delete" src="https://github.com/user-attachments/assets/c8905df4-e366-41be-bab0-e6822fa11017" />
+### 2. Profile Submission Output
+
+![Submitted student profile confirmation](Screenshots/ouput.png)
+
+### 3. View All Student Profiles
+
+![Student profile list](Screenshots/liststudent.png)
+
+### 4. Search Student Profiles
+
+![Search student profiles](Screenshots/search.png)
+
+### 5. Edit Student Profile
+
+![Edit student profile page](Screenshots/edit.png)
+
+### 6. Delete Student Profile
+
+![Delete student profile confirmation](Screenshots/delete.png)
